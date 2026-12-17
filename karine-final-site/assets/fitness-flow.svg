@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">Stretching at sunrise</title><desc id="desc">A simple original illustration of a person stretching outdoors at sunrise.</desc>
+  <rect width="480" height="360" rx="28" fill="#e9f1e9"/>
+  <circle cx="366" cy="91" r="46" fill="#e7bf78"/>
+  <path d="M0 230c72-44 139-43 217 0s161 44 263-8v138H0z" fill="#c4dccd"/>
+  <path d="M0 277c88-37 157-18 233 17 76 35 154 33 247-4v70H0z" fill="#83ad96"/>
+  <path d="M119 260c14-47 30-70 57-85m0 0 37 31m-37-31-30-42m30 42 45-48m-45 48 48 14m-48-14-8 68m-28 5 56 4m-44-111c-2-13 3-23 15-28 13-5 24 0 28 12s-1 22-14 28c-12 5-25 0-29-12z" fill="none" stroke="#285a4d" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
+  <path d="M85 303h306" stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".75"/>
+  <path d="M70 86v35m-17-17h34M423 173v24m-12-12h24" stroke="#d29b4f" stroke-linecap="round" stroke-width="5"/>
+</svg>
