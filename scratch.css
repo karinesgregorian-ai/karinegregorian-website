@@ -1,0 +1,34 @@
+/* Original stylesheet for the from-scratch page; no Bootstrap is used here. */
+:root { --night: #12221f; --forest: #1e5148; --mint: #c9e2d5; --paper: #fbf8f1; --ink: #20312d; --accent: #e7bf78; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.7 Georgia, "Times New Roman", serif; }
+a { color: #175e50; text-underline-offset: 3px; }
+a:hover { color: #8b5614; }
+.scratch-nav { background: var(--night); padding: 1rem max(1.25rem, calc((100% - 1050px)/2)); display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.scratch-nav a { color: #fff; font: 700 .9rem/1.4 Arial, sans-serif; text-decoration: none; }
+.scratch-nav .nav-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+.hero { min-height: 360px; padding: 5rem 1.5rem; color: white; background: radial-gradient(circle at 78% 28%, rgba(201,226,213,.28), transparent 20rem), linear-gradient(125deg, #12221f, #286256); }
+.hero-inner, .page-wrap { max-width: 1050px; margin: 0 auto; }
+.hero h1 { max-width: 720px; margin: .3rem 0 1rem; font: 700 clamp(2.7rem, 7vw, 5rem)/1.02 Arial, sans-serif; letter-spacing: -.045em; }
+.hero p { max-width: 610px; color: #e5efe8; font-size: 1.15rem; }
+.eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .16em; font: 700 .78rem Arial, sans-serif; }
+.page-wrap { padding: 3rem 1.25rem 5rem; }
+.panel { margin: 1.5rem 0; padding: clamp(1.3rem, 4vw, 2.2rem); border: 1px solid #e6e2d7; border-radius: 1rem; background: white; box-shadow: 0 14px 36px rgba(26,53,43,.06); }
+.panel h2 { margin-top: 0; color: var(--forest); font: 700 1.7rem/1.25 Arial, sans-serif; }
+.panel h3 { color: var(--forest); font: 700 1.15rem Arial, sans-serif; }
+.tip-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.tip-card { padding: 1rem; border-radius: .75rem; background: #f1f5f0; }
+.tip-card p { margin-bottom: 0; }
+.image-row { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(200px, .9fr); align-items: center; gap: 2rem; }
+.fitness-art { width: 100%; max-width: 360px; justify-self: center; }
+ol, ul { padding-left: 1.4rem; }
+li { margin: .35rem 0; }
+.video-frame, .tableau-frame { display: block; width: 100%; border: 0; border-radius: .75rem; background: #eff3ee; }
+.video-frame { aspect-ratio: 16 / 9; }
+.tableau-frame { height: 760px; }
+.small-note { color: #55635e; font-size: .9rem; }
+.top-link { display: inline-block; margin-top: 1rem; font: 700 .9rem Arial, sans-serif; }
+.scratch-footer { padding: 2rem 1.25rem; text-align: center; background: var(--night); color: #e8f1ec; font: .9rem Arial, sans-serif; }
+.scratch-footer a { color: #e5c78f; }
+@media (max-width: 650px) { .scratch-nav { align-items: flex-start; flex-direction: column; } .image-row { grid-template-columns: 1fr; } .tip-grid { grid-template-columns: 1fr; } .tableau-frame { height: 620px; } }
